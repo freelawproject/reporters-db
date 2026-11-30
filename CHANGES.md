@@ -11,7 +11,7 @@
  - Other features (suggestions welcome)?
 
 ## Upcoming Changes
- -
+ - Add the all-caps "NW3D" variation of North Western Reporter, third series ("N.W.3d") (#296)
 
 
 ## Current Version
