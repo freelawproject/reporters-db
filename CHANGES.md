@@ -11,10 +11,18 @@
  - Other features (suggestions welcome)?
 
 ## Upcoming Changes
- - Add all-caps, no-period series variations to the West regional reporters: "NW3D" (N.W.3d), "NE2D" and "NE3D" (N.E.), "SE2D" (S.E.), "P2D" and "P3D" (P.), and "A2D" and "A3D" (A.). Also add the "A3d" variation of A.3d. (#296)
+ -
 
 
 ## Current Version
+- 3.2.69 (2026-11-30)
+
+Changes:
+
+ - Add all-caps, no-period series variations to the West regional reporters: "NW3D" (N.W.3d), "NE2D" and "NE3D" (N.E.), "SE2D" (S.E.), "P2D" and "P3D" (P.), and "A2D" and "A3D" (A.). Also add the "A3d" variation of A.3d. (#297)
+
+## Past Versions
+
 - 3.2.68 (2026-11-18)
 
 Changes:
@@ -22,8 +30,6 @@ Changes:
  - Drop support for Python 3.9 and 3.10, which are EOL (3.9 is no longer available on GitHub's ubuntu-latest runners), and add support for Python 3.14 (#289)
  - Publish to PyPI with trusted publishing instead of an API token. (#291)
  - Add the "FLRA" variation of Decisions of the Federal Labor Relations Authority, and start that edition in 1979, the year the Authority began issuing decisions. (#293)
-
-## Past Versions
 
 - 3.2.67 (2026-10-09)
 
