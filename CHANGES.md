@@ -11,7 +11,7 @@
  - Other features (suggestions welcome)?
 
 ## Upcoming Changes
- - Add the all-caps "NW3D" variation of North Western Reporter, third series ("N.W.3d") (#296)
+ - Add all-caps, no-period series variations to the West regional reporters: "NW3D" (N.W.3d), "NE2D" and "NE3D" (N.E.), "SE2D" (S.E.), "P2D" and "P3D" (P.), and "A2D" and "A3D" (A.). Also add the "A3d" variation of A.3d. (#296)
 
 
 ## Current Version
