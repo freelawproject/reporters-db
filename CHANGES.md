@@ -11,7 +11,7 @@
  - Other features (suggestions welcome)?
 
 ## Upcoming Changes
- -
+ - Add the all-caps "AM. TRIBAL LAW" variation of West's American Tribal Law Reporter ("Am. Tribal Law"), as written by the scan portal (#300)
 
 
 ## Current Version
