@@ -11,7 +11,9 @@
  - Other features (suggestions welcome)?
 
 ## Upcoming Changes
- -
+
+ - Add 18 Pennsylvania reporters found while auditing CourtListener's coverage (17 county reporters and the statewide Municipal Law Reporter): Dauph., Erie Co. L.J., Westmoreland L.J., Berks Co. L.J., Bucks Co. L. Rep., Leh. L.J., Schuyl. Leg. Rec., Fay. L.J., Cumb. L.J., Beaver Co. L.J., Mun. L. Rep., Lyc. Rep., Leb. Co. L.J., Cambria Co., Northampton Co. Rep., Monroe L.R., Adams L.J. and Lawrence L.J. Start dates are not yet researched.
+ - Add the no-period variations found in the same audit to 11 Pennsylvania reporters already listed: "PLJ" (Pitts L.J.), "Montg", "DelCo", "Fiduciary" (Pa. Fid.), "LuzLReg" (Luz. L.R.), "LackJur", "LancRev", "Chest", "NorthumbLJ", "WashCo" and "Som".
 
 
 ## Current Version

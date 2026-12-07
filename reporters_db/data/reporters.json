@@ -547,6 +547,28 @@
             "variations": {}
         }
     ],
+    "Adams L.J.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Adams L.J.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Adams County Legal Journal (Pa.)",
+            "notes": "Listed as \"Adams County Legal Journal\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Adams Co. L.J.": "Adams L.J.",
+                "Adams LJ": "Adams L.J.",
+                "Adams Leg. J.": "Adams L.J.",
+                "AdamsLJ": "Adams L.J."
+            }
+        }
+    ],
     "Add.": [
         {
             "cite_format": "{reporter} {page}",
@@ -2832,6 +2854,27 @@
             }
         }
     ],
+    "Beaver Co. L.J.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Beaver Co. L.J.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Beaver County Legal Journal (Pa.)",
+            "notes": "Listed as \"Beaver County Legal Journal\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Beaver": "Beaver Co. L.J.",
+                "Beaver Co. Leg. J.": "Beaver Co. L.J.",
+                "Beaver L.J.": "Beaver Co. L.J."
+            }
+        }
+    ],
     "Bedell": [
         {
             "cite_type": "state",
@@ -2928,6 +2971,27 @@
             "mlz_jurisdiction": [],
             "name": "Benefits Review Board Service",
             "variations": {}
+        }
+    ],
+    "Berks Co. L.J.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Berks Co. L.J.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Berks County Law Journal (Pa.)",
+            "notes": "Listed as \"Berks County Law Journal\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Berks": "Berks Co. L.J.",
+                "Berks Co.": "Berks Co. L.J.",
+                "Berks L.J.": "Berks Co. L.J."
+            }
         }
     ],
     "Betts' Dec.": [
@@ -3597,6 +3661,27 @@
                 "Buch.": "Buchanan",
                 "Buchan.": "Buchanan",
                 "Buchanan.": "Buchanan"
+            }
+        }
+    ],
+    "Bucks Co. L. Rep.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Bucks Co. L. Rep.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Bucks County Law Reporter (Pa.)",
+            "notes": "Listed as \"Bucks County Law Reporter\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Bucks": "Bucks Co. L. Rep.",
+                "Bucks Co.": "Bucks Co. L. Rep.",
+                "Bucks Co. L.R.": "Bucks Co. L. Rep."
             }
         }
     ],
@@ -4616,6 +4701,27 @@
             }
         }
     ],
+    "Cambria Co.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Cambria Co.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Cambria County Reports (Pa.)",
+            "notes": "Preceded by Cambria County Law Journal Reports, vols. 1-12 (1917-1928). Listed as \"Cambria County Legal Journal\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Cambria": "Cambria Co.",
+                "Cambria Co. L.J.": "Cambria Co.",
+                "Cambria Co. Rep.": "Cambria Co."
+            }
+        }
+    ],
     "Can. Com. L. Guide (CCH)": [
         {
             "cite_type": "specialty",
@@ -4865,6 +4971,7 @@
             ],
             "name": "Chester County Reports (Pa.)",
             "variations": {
+                "Chest": "Chest.",
                 "Chester Co. Rep.": "Chest."
             }
         }
@@ -6389,6 +6496,27 @@
             "variations": {}
         }
     ],
+    "Cumb. L.J.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Cumb. L.J.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Cumberland Law Journal (Pa.)",
+            "notes": "Listed as \"Cumberland Law Journal\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Cumb": "Cumb. L.J.",
+                "Cumb.": "Cumb. L.J.",
+                "Cumberland L.J.": "Cumb. L.J."
+            }
+        }
+    ],
     "Curt.": [
         {
             "cite_type": "federal",
@@ -6965,6 +7093,27 @@
             "variations": {}
         }
     ],
+    "Dauph.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Dauph.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Dauphin County Reports (Pa.)",
+            "notes": "Listed as \"Dauphin County Reporter\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Dauph": "Dauph.",
+                "Dauph. Co.": "Dauph.",
+                "Dauph. Co. Rep.": "Dauph."
+            }
+        }
+    ],
     "Davis. L. Ct. Cas.": [
         {
             "cite_type": "state",
@@ -7211,9 +7360,11 @@
             ],
             "name": "Delaware County (Pa.)",
             "variations": {
+                "Del Co": "Del. Co.",
                 "Del. Co. Rep.": "Del. Co.",
                 "Del.Co.": "Del. Co.",
                 "Del.Co.Rep.": "Del. Co.",
+                "DelCo": "Del. Co.",
                 "Delaware Co. Reports": "Del. Co."
             }
         }
@@ -8030,6 +8181,27 @@
                 "ELR": "Envtl. L. Rep. (Envtl. Law Inst.)",
                 "Envtl. L. Rep.": "Envtl. L. Rep. (Envtl. Law Inst.)",
                 "Envtl. L.Rep.": "Envtl. L. Rep. (Envtl. Law Inst.)"
+            }
+        }
+    ],
+    "Erie Co. L.J.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Erie Co. L.J.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Erie County Legal Journal (Pa.)",
+            "notes": "Listed as \"Erie County Legal Journal\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Erie": "Erie Co. L.J.",
+                "Erie Co. Leg. J.": "Erie Co. L.J.",
+                "Erie L.J.": "Erie Co. L.J."
             }
         }
     ],
@@ -9236,6 +9408,28 @@
             "mlz_jurisdiction": [],
             "name": "Family Law Tax Guide",
             "variations": {}
+        }
+    ],
+    "Fay. L.J.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Fay. L.J.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Fayette Legal Journal (Pa.)",
+            "notes": "Listed as \"Fayette Legal Journal\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Fay LJ": "Fay. L.J.",
+                "FayLJ": "Fay. L.J.",
+                "Fayette L.J.": "Fay. L.J.",
+                "Fayette Leg. J.": "Fay. L.J."
+            }
         }
     ],
     "Fed. Audit Guide (CCH)": [
@@ -14274,7 +14468,10 @@
             "name": "Lackawanna Jurist (Pa.)",
             "variations": {
                 "Lac. Jur.": "Lack.Jur.",
-                "Lack.Jurist": "Lack.Jur."
+                "Lack Jur": "Lack.Jur.",
+                "Lack. Jur.": "Lack.Jur.",
+                "Lack.Jurist": "Lack.Jur.",
+                "LackJur": "Lack.Jur."
             }
         }
     ],
@@ -14291,7 +14488,11 @@
                 "us:pa;supreme.court"
             ],
             "name": "Lancaster Law Review",
-            "variations": {}
+            "variations": {
+                "Lanc Rev": "Lanc. L. Rev.",
+                "Lanc. Rev.": "Lanc. L. Rev.",
+                "LancRev": "Lanc. L. Rev."
+            }
         }
     ],
     "Lans.": [
@@ -14466,6 +14667,28 @@
             "variations": {}
         }
     ],
+    "Lawrence L.J.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Lawrence L.J.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Lawrence Law Journal (Pa.)",
+            "notes": "Listed as \"Lawrence Law Journal\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Law LJ": "Lawrence L.J.",
+                "Law. L.J.": "Lawrence L.J.",
+                "LawLJ": "Lawrence L.J.",
+                "Lawrence Co. L.J.": "Lawrence L.J."
+            }
+        }
+    ],
     "Lea.": [
         {
             "cite_type": "state",
@@ -14481,6 +14704,27 @@
             "name": "Lea's Tennessee Reports",
             "variations": {
                 "Lea": "Lea."
+            }
+        }
+    ],
+    "Leb. Co. L.J.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Leb. Co. L.J.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Lebanon County Legal Journal (Pa.)",
+            "notes": "Listed as \"Lebanon County Legal Journal\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Leb. Co. Leg. J.": "Leb. Co. L.J.",
+                "Lebanon": "Leb. Co. L.J.",
+                "Lebanon Co. L.J.": "Leb. Co. L.J."
             }
         }
     ],
@@ -14604,6 +14848,27 @@
             "variations": {
                 "Leg. Gaz.": "Legal Gaz.",
                 "Leg. Gaz. Rep.": "Legal Gaz."
+            }
+        }
+    ],
+    "Leh. L.J.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Leh. L.J.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Lehigh Law Journal (Pa.)",
+            "notes": "Listed as \"Lehigh Law Journal\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Leh LJ": "Leh. L.J.",
+                "LehLJ": "Leh. L.J.",
+                "Lehigh L.J.": "Leh. L.J."
             }
         }
     ],
@@ -14835,9 +15100,36 @@
             ],
             "name": "Luzerne Legal Register (Pa.)",
             "variations": {
+                "Luz LReg": "Luz. L.R.",
+                "Luz. L. Reg.": "Luz. L.R.",
+                "Luz. L. Reg. Rep.": "Luz. L.R.",
                 "Luz. Leg. Reg.": "Luz. L.R.",
                 "Luz. Leg. Reg. Rep.": "Luz. L.R.",
-                "Luz.L.R.": "Luz. L.R."
+                "Luz.L.R.": "Luz. L.R.",
+                "LuzLReg": "Luz. L.R.",
+                "LuzLRegRep": "Luz. L.R."
+            }
+        }
+    ],
+    "Lyc. Rep.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Lyc. Rep.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Lycoming Reporter (Pa.)",
+            "notes": "Published by the Lycoming Law Association.",
+            "variations": {
+                "Lyc.": "Lyc. Rep.",
+                "Lyc. Rptr.": "Lyc. Rep.",
+                "Lycoming": "Lyc. Rep.",
+                "Lycoming Rep.": "Lyc. Rep."
             }
         }
     ],
@@ -16825,6 +17117,28 @@
             }
         }
     ],
+    "Monroe L.R.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Monroe L.R.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Monroe Legal Reporter (Pa.)",
+            "notes": "Listed as \"Monroe Legal Reporter\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Monroe L. Rep.": "Monroe L.R.",
+                "Monroe LR": "Monroe L.R.",
+                "Monroe Leg. Rep.": "Monroe L.R.",
+                "MonroeLR": "Monroe L.R."
+            }
+        }
+    ],
     "Mont.": [
         {
             "cite_type": "state",
@@ -16918,6 +17232,7 @@
             "variations": {
                 "Mont'g. Co. L. Rep.": "Montg.",
                 "Mont'g. L. Rep.": "Montg.",
+                "Montg": "Montg.",
                 "Montg. (Pa.)": "Montg.",
                 "Montg. CLR": "Montg.",
                 "Montg. CLR.": "Montg.",
@@ -17014,6 +17329,28 @@
             "variations": {
                 "Mor.Ia.": "Morris",
                 "Morr.": "Morris"
+            }
+        }
+    ],
+    "Mun. L. Rep.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Mun. L. Rep.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Municipal Law Reporter (Pa.)",
+            "notes": "Continued as Chrostwaite's Pennsylvania Municipal Law Reporter, vols. 75-88 (1984-1997). Statewide subject reporter, not a county reporter.",
+            "variations": {
+                "Mun": "Mun. L. Rep.",
+                "Mun.": "Mun. L. Rep.",
+                "Mun. L.R.": "Mun. L. Rep.",
+                "Munic. L.R.": "Mun. L. Rep."
             }
         }
     ],
@@ -19441,6 +19778,29 @@
             }
         }
     ],
+    "Northampton Co. Rep.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Northampton Co. Rep.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Northampton County Reporter (Pa.)",
+            "notes": "Listed as \"Northampton County Reporter\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "North": "Northampton Co. Rep.",
+                "North. Co.": "Northampton Co. Rep.",
+                "North. Co. Rep.": "Northampton Co. Rep.",
+                "Northam.": "Northampton Co. Rep.",
+                "Northampton Co. Repr.": "Northampton Co. Rep."
+            }
+        }
+    ],
     "Northumb. L.J.": [
         {
             "cite_type": "state_regional",
@@ -19455,10 +19815,12 @@
             ],
             "name": "Northumberland Legal Journal (Pa.)",
             "variations": {
+                "Northumb LJ": "Northumb. L.J.",
                 "Northumb. L.J": "Northumb. L.J.",
                 "Northumb. Legal. J.": "Northumb. L.J.",
                 "Northumb.L.J": "Northumb. L.J.",
                 "Northumb.L.J.": "Northumb. L.J.",
+                "NorthumbLJ": "Northumb. L.J.",
                 "Northumberland Co. Leg. Jour": "Northumb. L.J.",
                 "Northumberland L.J.": "Northumb. L.J."
             }
@@ -21523,7 +21885,11 @@
                 "us:pa;court.common.pleas"
             ],
             "name": "Pennsylvania Fiduciary Reporter",
-            "variations": {}
+            "variations": {
+                "Fid. Rep.": "Pa. Fid.",
+                "Fiduc. Rep.": "Pa. Fid.",
+                "Fiduciary": "Pa. Fid."
+            }
         }
     ],
     "Pa. Jud. Disc. LEXIS": [
@@ -22355,6 +22721,8 @@
             ],
             "name": "Pittsburgh Legal Journal",
             "variations": {
+                "P.L.J.": "Pitts L.J.",
+                "PLJ": "Pitts L.J.",
                 "Pitt.L.J.": "Pitts L.J.",
                 "Pitts. L. J.": "Pitts L.J.",
                 "Pitts. Leg. J.": "Pitts L.J.",
@@ -23929,6 +24297,30 @@
             }
         }
     ],
+    "Schuyl. Leg. Rec.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Schuyl. Leg. Rec.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Schuylkill Legal Record (Pa.)",
+            "notes": "Listed as \"Schuylkill Legal Record\" in the Pa. Department of State directory of legal publications: https://www.pa.gov/agencies/dos/resources/business-resources/geographical-listing-of-legal-publications1.html",
+            "variations": {
+                "Sch LR": "Schuyl. Leg. Rec.",
+                "Sch. L.R.": "Schuyl. Leg. Rec.",
+                "Sch. Leg. Rec.": "Schuyl. Leg. Rec.",
+                "SchLR": "Schuyl. Leg. Rec.",
+                "Schuy. Leg. Rec.": "Schuyl. Leg. Rec.",
+                "Schuyl. L. Rec.": "Schuyl. Leg. Rec."
+            }
+        }
+    ],
     "Sec. & Fed. Corp. L. Rep. (West)": [
         {
             "cite_type": "specialty",
@@ -24329,6 +24721,7 @@
             ],
             "name": "Somerset Legal Journal (Pa.)",
             "variations": {
+                "Som": "Som. L.J.",
                 "Som.": "Som. L.J.",
                 "Som. Leg. J. (Pa.)": "Som. L.J.",
                 "Som.L.J.": "Som. L.J.",
@@ -27893,11 +28286,13 @@
             ],
             "name": "Washington County Reports, Pennsylvania",
             "variations": {
+                "Wash Co": "Wash. Co.",
                 "Wash. Co (Pa.)": "Wash. Co.",
                 "Wash. Co. R.": "Wash. Co.",
                 "Wash. Co. Rep.": "Wash. Co.",
                 "Wash. Co. Repr.": "Wash. Co.",
-                "Wash.Co.": "Wash. Co."
+                "Wash.Co.": "Wash. Co.",
+                "WashCo": "Wash. Co."
             }
         }
     ],
@@ -28142,6 +28537,28 @@
             ],
             "name": "Western Jurist (Des Moines, Iowa)",
             "variations": {}
+        }
+    ],
+    "Westmoreland L.J.": [
+        {
+            "cite_type": "state",
+            "editions": {
+                "Westmoreland L.J.": {
+                    "end": null,
+                    "start": "1750-01-01T00:00:00"
+                }
+            },
+            "mlz_jurisdiction": [
+                "us:pa;court.common.pleas"
+            ],
+            "name": "Westmoreland Law Journal (Pa.)",
+            "notes": "Published by the Westmoreland Bar Association as \"Westmoreland Law Journal\": https://westbar.org/wlj",
+            "variations": {
+                "West": "Westmoreland L.J.",
+                "Westm. L.J.": "Westmoreland L.J.",
+                "Westmore. L.J.": "Westmoreland L.J.",
+                "Westmoreland Co. L.J.": "Westmoreland L.J."
+            }
         }
     ],
     "Whart.": [
