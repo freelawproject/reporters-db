@@ -11,17 +11,23 @@
  - Other features (suggestions welcome)?
 
 ## Upcoming Changes
- - Add the all-caps "AM. TRIBAL LAW" variation of West's American Tribal Law Reporter ("Am. Tribal Law"), as written by the scan portal (#300)
+ -
 
 
 ## Current Version
+- 3.2.70 (2026-12-07)
+
+Changes:
+
+ - Add the all-caps "AM. TRIBAL LAW" variation of West's American Tribal Law Reporter ("Am. Tribal Law"), as written by the scan portal (#301)
+
+## Past Versions
+
 - 3.2.69 (2026-11-30)
 
 Changes:
 
  - Add all-caps, no-period series variations to the West regional reporters: "NW3D" (N.W.3d), "NE2D" and "NE3D" (N.E.), "SE2D" (S.E.), "P2D" and "P3D" (P.), and "A2D" and "A3D" (A.). Also add the "A3d" variation of A.3d. (#297)
-
-## Past Versions
 
 - 3.2.68 (2026-11-18)
 
