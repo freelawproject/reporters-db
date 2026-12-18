@@ -1,5 +1,5 @@
 import re
-from collections import OrderedDict
+from collections import OrderedDict, defaultdict
 from string import Template
 
 
@@ -88,7 +88,7 @@ def suck_out_formats(reporters):
 
 
 def names_to_abbreviations(reporters):
-    """Build a dict mapping names to their variations
+    """Build a dict mapping reporter names to their edition abbreviations.
 
     Something like:
 
@@ -96,19 +96,27 @@ def names_to_abbreviations(reporters):
             "Atlantic Reporter": ['A.', 'A.2d'],
         }
 
-    Note that the abbreviations are sorted by start date.
+    Include each edition once, using its earliest known start date. Break
+    date ties by abbreviation and sort editions with unknown starts last.
     """
-    names = {}
-    for _reporter_key, data_list in reporters.items():
+    names = defaultdict(dict)
+    for data_list in reporters.values():
         for data in data_list:
-            abbrevs = data["editions"].keys()
-            # Sort abbreviations by start date of the edition
-            abbrevs = sorted(
-                abbrevs, key=lambda x: str(data["editions"][x]["start"]) + x
-            )
-            names[data["name"]] = abbrevs
-    sorted_names = OrderedDict(sorted(names.items(), key=lambda t: t[0]))
-    return sorted_names
+            editions = names[data["name"]]
+            for abbreviation, edition in data["editions"].items():
+                # ISO dates sort chronologically, followed by str(None).
+                start = str(edition["start"])
+                editions[abbreviation] = min(
+                    start, editions.get(abbreviation, start)
+                )
+
+    return OrderedDict(
+        (
+            name,
+            sorted(editions, key=lambda abbrev: (editions[abbrev], abbrev)),
+        )
+        for name, editions in sorted(names.items())
+    )
 
 
 def process_variables(variables):

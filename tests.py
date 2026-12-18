@@ -18,7 +18,7 @@ from reporters_db import (
     REPORTERS,
     VARIATIONS_ONLY,
 )
-from reporters_db.utils import recursive_substitute
+from reporters_db.utils import names_to_abbreviations, recursive_substitute
 
 VALID_CITE_TYPES = (
     "federal",
@@ -239,6 +239,47 @@ class ReportersTest(BaseTestCase):
         """Do we get something like we expected in the NAME_TO_EDITION var?"""
         self.assertEqual(
             ["A.", "A.2d", "A.3d"], NAMES_TO_EDITIONS["Atlantic Reporter"]
+        )
+
+    def test_names_to_editions_includes_each_reporter_edition(self):
+        for _, _, data in iter_reporters():
+            name = data["name"]
+            self.assertLessEqual(
+                data["editions"].keys(),
+                set(NAMES_TO_EDITIONS[name]),
+                msg=f"Missing editions for {name}",
+            )
+
+    def test_names_to_editions_merges_shared_names_in_edition_order(self):
+        name = "Example Reports"
+        reporters = {
+            "B.": [
+                {
+                    "name": name,
+                    "editions": {
+                        "B.": {"start": datetime.datetime(2020, 1, 1)},
+                        "C.": {"start": None},
+                        "D.": {"start": datetime.datetime(2000, 1, 1)},
+                    },
+                },
+                {
+                    "name": name,
+                    "editions": {
+                        "B.": {"start": datetime.datetime(1990, 1, 1)},
+                    },
+                },
+            ],
+            "A.": [
+                {
+                    "name": name,
+                    "editions": {
+                        "A.": {"start": datetime.datetime(2000, 1, 1)}
+                    },
+                }
+            ],
+        }
+        self.assertEqual(
+            ["B.", "A.", "D.", "C."], names_to_abbreviations(reporters)[name]
         )
 
     def test_editions_ordering(self):

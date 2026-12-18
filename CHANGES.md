@@ -11,7 +11,7 @@
  - Other features (suggestions welcome)?
 
 ## Upcoming Changes
- -
+ - Include all editions when reporters share a name in `NAMES_TO_EDITIONS`. (#303)
 
 
 ## Current Version
