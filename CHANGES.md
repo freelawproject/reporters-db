@@ -12,6 +12,10 @@
 
 ## Upcoming Changes
  - Include all editions when reporters share a name in `NAMES_TO_EDITIONS`. (#303)
+ - Add "P.S." (Purdon's Pennsylvania Statutes) with its "Pa. Stat." and "Pa.
+   Stat. Ann." variations, and add the "Pa.C.S.", "Pa.C.S.A." and "Pa. Cons.
+   Stat. Ann." variations to Pa. Cons. Stat. Both accept section numbers with a
+   letter, such as "24 P.S. § 17-1729-A"
 
 
 ## Current Version
