@@ -4715,6 +4715,37 @@
             "variations": []
         }
     ],
+    "P.S.": [
+        {
+            "cite_type": "leg_statute",
+            "end": null,
+            "examples": [
+                "65 P.S. § 67.708",
+                "65 P.S. §67.102",
+                "77 P.S. §§ 1-1041.1",
+                "35 P.S. § 780-113",
+                "24 P.S. § 17-1729-A",
+                "72 P.S. § 8102-C.3",
+                "72 P.S. §8101C",
+                "72 P.S. §8102.C.5",
+                "24 P.S. §§ 17-1701-A-17-1751-A",
+                "35 Pa. Stat. § 780-113",
+                "35 Pa. Stat. Ann. § 780-113",
+                "35 PA. STAT. ANN. § 780-113"
+            ],
+            "jurisdiction": "Pennsylvania",
+            "name": "Purdon's Pennsylvania Statutes (unconsolidated)",
+            "regexes": [
+                "(?P<title>\\d+)\\s+$reporter\\s+$section_marker\\s*(?P<section>\\d+(?:[a-zA-Z]\\b)?(?:[.:\\-]\\d+(?:[a-zA-Z]\\b)?|-[A-Z]\\b|\\.[A-Z]\\.\\d+){0,6})"
+            ],
+            "start": null,
+            "variations": [
+                "Pa. Stat.",
+                "Pa. Stat. Ann.",
+                "PA. STAT. ANN."
+            ]
+        }
+    ],
     "Pa. Bull.": [
         {
             "cite_type": "admin_register",
@@ -4754,16 +4785,34 @@
             "cite_type": "leg_statute",
             "end": null,
             "examples": [
-                "1 Pa. Cons. Stat. § 229:08"
+                "1 Pa. Cons. Stat. § 1922",
+                "2 Pa. Cons. Stat. §§ 501-508",
+                "75 Pa. Cons. Stat. Ann. § 3732",
+                "42 Pa.C.S. § 5103",
+                "42 Pa.C.S. §5928",
+                "4 Pa. C.S. §§1101-1904",
+                "42 Pa.C.S. § 9799.14",
+                "75 Pa.C.S.A. § 3742",
+                "13 PA.C.S. § 8313",
+                "18 PA.C.S.A. § 3126",
+                "18 PA. CONS. STAT. ANN. § 903",
+                "26 Pa.C.S. §§ 101-1106"
             ],
             "jurisdiction": "Pennsylvania",
             "name": "Pennsylvania Consolidated Statutes",
-            "notes": "Automatically generated. Remove this message if replacing with real examples.",
             "regexes": [
-                "(?P<title>\\d+) $reporter § $law_section"
+                "(?P<title>\\d+)\\s+$reporter\\s+$section_marker\\s*(?P<section>\\d+(?:[a-zA-Z]\\b)?(?:[.:\\-]\\d+(?:[a-zA-Z]\\b)?|-[A-Z]\\b|\\.[A-Z]\\.\\d+){0,6})"
             ],
             "start": null,
-            "variations": []
+            "variations": [
+                "Pa.C.S.",
+                "Pa. C.S.",
+                "Pa.C.S.A.",
+                "PA.C.S.",
+                "PA.C.S.A.",
+                "Pa. Cons. Stat. Ann.",
+                "PA. CONS. STAT. ANN."
+            ]
         }
     ],
     "Pa. Laws": [
