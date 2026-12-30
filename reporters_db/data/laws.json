@@ -5556,6 +5556,37 @@
             ]
         }
     ],
+    "U.S.S.G.": [
+        {
+            "cite_type": "admin_compilation",
+            "end": null,
+            "examples": [
+                "U.S.S.G. § 2D1.1",
+                "U.S.S.G. §2D1.1",
+                "U.S.S.G. §§ 4A1.1",
+                "U.S.S.G. Section 1B1.3",
+                "USSG §2D1.1",
+                "U.S. Sentencing Guidelines § 2B1.1",
+                "U.S. Sentencing Guidelines Manual § 5K2.0",
+                "United States Sentencing Guidelines § 4B1.1",
+                "United States Sentencing Commission, Guidelines Manual, §3E1.1"
+            ],
+            "href": "https://www.ussc.gov/guidelines",
+            "jurisdiction": "United States",
+            "name": "United States Sentencing Commission Guidelines Manual",
+            "regexes": [
+                "$reporter,?\\s+$section_marker\\s*(?P<section>\\d[A-Z]\\d+\\.\\d+)"
+            ],
+            "start": null,
+            "variations": [
+                "USSG",
+                "U.S. Sentencing Guidelines",
+                "U.S. Sentencing Guidelines Manual",
+                "United States Sentencing Guidelines",
+                "United States Sentencing Commission, Guidelines Manual"
+            ]
+        }
+    ],
     "Utah Admin. Code": [
         {
             "cite_type": "admin_compilation",

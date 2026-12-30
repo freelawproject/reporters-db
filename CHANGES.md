@@ -12,6 +12,7 @@
 
 ## Upcoming Changes
  - Include all editions when reporters share a name in `NAMES_TO_EDITIONS`. (#303)
+ - Add the U.S. Sentencing Guidelines ("U.S.S.G.") to `laws.json`, with "USSG" and the spelled-out names as variations. (#306)
 
 
 ## Current Version
